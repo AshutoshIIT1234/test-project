@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+pyttsx3
+selenium
+pyautogui
+webdriver-manager
